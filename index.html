@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home">
+    <header>
+        <h1>Моя страница-визитка</h1>
+        <nav>
+            <a href="index.html">Главная</a> | <a href="projects.html">Мои проекты</a>
+        </nav>
+        <hr>
+    </header>
+    <main id="main-content">
+        <section>
+            <h2>Обо мне</h2>
+            <img src="images/my-photo.jpg" alt="Фотография Безбородова Сергея Николаевича" width="250">
+            <p>Меня зовут Безбородов Сергей Николаевич. Я студент и начинающий веб-разработчик.</p>
+            <p>Учусь в ВГТУ, группа бРПО-262. Изучаю HTML, CSS и JavaScript.</p>
+        </section>
+        <section>
+            <h2>Мои интересы</h2>
+            <ul>
+                <li>Программирование</li>
+                <li>Компьютерные технологии</li>
+                <li>Создание сайтов</li>
+            </ul>
+            <h2>Мои цели</h2>
+            <ol>
+                <li>Изучить основы HTML.</li>
+                <li>Научиться оформлять страницы с помощью CSS.</li>
+                <li>Освоить JavaScript.</li>
+            </ol>
+            <p>Сайт моего вуза: <a href="https://cchgeu.ru/" target="_blank" rel="noopener">ВГТУ</a>.</p>
+        </section>
+        <section>
+            <h2>Связаться со мной</h2>
+            <form action="#" method="post">
+                <p><label>Имя: <input type="text" name="name" required></label></p>
+                <p><label>Email: <input type="email" name="email" required></label></p>
+                <p><label>Сообщение:<br><textarea name="message" rows="5" cols="35" required></textarea></label></p>
+                <input type="submit" value="Отправить">
+            </form>
+        </section>
+        <section>
+            <h2>Интерактивная часть</h2>
+            <button type="button" id="myBtn">Нажми меня</button>
+            <button type="button" id="counterBtn">Счётчик кликов</button>
+            <p id="counterValue" aria-live="polite">Количество кликов: 0</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
