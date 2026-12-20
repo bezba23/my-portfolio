@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170" viewBox="0 0 300 170">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#263e33"/><stop offset="1" stop-color="#101e19"/></linearGradient><radialGradient id="plate"><stop stop-color="#fffdf5"/><stop offset=".8" stop-color="#f3e8d2"/><stop offset="1" stop-color="#d7c6a9"/></radialGradient></defs>
+<rect width="300" height="170" fill="url(#bg)"/><path d="M0 142L300 20M0 169L300 47M0 115L280 0" stroke="#ffffff" stroke-opacity=".04" stroke-width="2"/>
+<circle cx="103" cy="86" r="68" fill="#0c1612" opacity=".5"/><circle cx="100" cy="82" r="64" fill="url(#plate)"/><circle cx="100" cy="82" r="50" fill="none" stroke="#c9b99d" stroke-width="1.5"/>
+<g stroke="#d9a13f" stroke-width="4" stroke-linecap="round" fill="none"><path d="M67 71q34-30 65 7t-61 24q-25-24 26-44t29 38q-42 26-58-10t59-17"/><path d="M65 85q19 35 58 8t-30-29q-38 20 1 43t42-28"/><path d="M78 54q53 4 46 36t-50 13"/></g>
+<g fill="#a83c2e"><circle cx="77" cy="67" r="7"/><circle cx="124" cy="93" r="7"/><circle cx="89" cy="107" r="5"/></g><g fill="#46743a"><path d="M105 69Q77 39 88 64Q92 77 105 69M105 69Q132 38 132 55Q129 69 105 69M105 69Q121 91 135 83Q131 71 105 69"/></g>
+<g fill="#e6d4ad"><rect x="178" y="33" width="90" height="1"/><rect x="178" y="137" width="90" height="1"/><text x="223" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="2">PASTA</text><text x="223" y="86" text-anchor="middle" font-family="Georgia,serif" font-size="21">Bistro</text><text x="223" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">FRESH FOOD</text></g>
+</svg>

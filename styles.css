@@ -1,0 +1,55 @@
+body {
+    background-color: #10152a;
+    background-image: url("images/background.svg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #e4e8f5;
+    margin: 0;
+}
+header, footer {
+    background-color: #151b35;
+    text-align: center;
+    padding: 28px 16px;
+}
+h1, h2 { color: #f0edff; text-align: center;
+    text-shadow: 0 3px 12px #7662cf; }
+h1 { font-size: 32px; margin: 0 0 18px; }
+h2 { font-size: 23px; margin-top: 0; }
+p { color: #d3d9ee; padding: 10px; margin: 0; }
+a { color: #bdb1ff; }
+nav a { display: inline-block; color: #eeeaff; font-weight: bold;
+    padding: 8px 18px; background-color: #30365b;
+    border-radius: 8px; text-decoration: none; }
+nav a:hover { background-color: #6554b7; }
+hr { border: 0; border-top: 1px solid #41496c; margin-top: 22px; }
+#main-content { max-width: 860px; margin: 32px auto; padding: 0 18px; }
+section, article { background-color: #202744;
+    border: 1px solid #424b75; border-radius: 18px;
+    padding: 26px; margin-bottom: 24px;
+    box-shadow: 0 10px 28px #080c2080; }
+img { display: block; margin: 16px auto; max-width: 100%;
+    height: auto; border-radius: 16px; }
+.home section:first-child img { border: 3px solid #8271dc; }
+.projects article { text-align: center; }
+input, textarea { padding: 10px; border: 1px solid #59638d;
+    border-radius: 8px; max-width: 100%; box-sizing: border-box;
+    background-color: #141a32; color: #fff; font: inherit; }
+input[type="submit"] { background-color: #7662cf; color: white;
+    padding: 12px 24px; border: none; border-radius: 9px; cursor: pointer; }
+input[type="submit"]:hover { background-color: #5944b4; }
+@media (max-width: 500px) { h1 { font-size: 25px; } section, article { padding: 16px; } }
+
+button {
+    background-color: #7662cf;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin: 5px;
+}
+button:hover {
+    background-color: #5944b4;
+}
