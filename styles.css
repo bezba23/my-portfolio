@@ -53,3 +53,61 @@ button {
 button:hover {
     background-color: #5944b4;
 }
+
+/* ===== htmx: индикаторы загрузки ===== */
+.indicator {
+    color: #bdb1ff;
+    font-style: italic;
+    margin-left: 8px;
+}
+
+/* htmx показывает элемент с классом htmx-indicator во время запроса. */
+.htmx-indicator {
+    display: inline;
+}
+
+/* Пока запрос не идёт, индикатор скрыт. */
+.indicator:not(.htmx-request) {
+    display: none;
+}
+
+/* ===== htmx: чат-заготовка ===== */
+.chat-messages {
+    background-color: #141a32;
+    border: 1px solid #424b75;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 16px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.message {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    background-color: #202744;
+    border-radius: 10px;
+}
+
+.comment {
+    background-color: #202744;
+    border-left: 3px solid #7662cf;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+}
+
+.chat-controls {
+    margin-top: 12px;
+}
+
+/* ===== htmx: список и результаты поиска ===== */
+#items, #results, #chat-search-results {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+#results p, #chat-search-results p {
+    color: #d3d9ee;
+    margin: 6px 0;
+}

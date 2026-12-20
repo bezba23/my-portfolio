@@ -51,7 +51,93 @@
             <button type="button" id="counterBtn">Счётчик кликов</button>
             <p id="counterValue" aria-live="polite">Количество кликов: 0</p>
         </section>
+
+        <section>
+            <h2>htmx: Задача A — «Загрузить ещё»</h2>
+            <div id="list">
+                <ul id="items"></ul>
+            </div>
+            <button hx-get="fragments/more-items.html"
+                    hx-target="#items"
+                    hx-swap="beforeend"
+                    hx-indicator="#more-indicator">
+                Загрузить ещё
+            </button>
+            <span id="more-indicator" class="indicator">Загрузка...</span>
+        </section>
+
+        <section>
+            <h2>htmx: Задача B — Форма комментария</h2>
+            <form hx-post="fragments/new-comment.html"
+                  hx-target="#comments"
+                  hx-swap="afterbegin"
+                  hx-indicator="#comment-indicator">
+                <p><label>Ваше имя: <input name="author" placeholder="Ваше имя" required></label></p>
+                <p><label>Комментарий:<br>
+                    <textarea name="text" placeholder="Ваш комментарий" rows="4" cols="35" required></textarea>
+                </label></p>
+                <button type="submit">Отправить</button>
+                <span id="comment-indicator" class="indicator">Отправка...</span>
+            </form>
+            <div id="comments"></div>
+        </section>
+
+        <section>
+            <h2>htmx: Задача C — Живой поиск</h2>
+            <input type="search"
+                   name="q"
+                   hx-get="fragments/search-results.html"
+                   hx-trigger="keyup changed delay:300ms"
+                   hx-target="#results"
+                   autocomplete="off"
+                   placeholder="Поиск...">
+            <div id="results"></div>
+        </section>
+
+        <section>
+            <h2>htmx: Мини-проект «Чат-заготовка»</h2>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Сюда будут подгружаться сообщения -->
+            </div>
+
+            <form hx-post="fragments/new-message.html"
+                  hx-target="#chat-messages"
+                  hx-swap="afterbegin"
+                  hx-indicator="#send-indicator">
+                <input type="text" name="message" placeholder="Введите сообщение..." required>
+                <button type="submit">Отправить</button>
+                <span id="send-indicator" class="indicator">Отправка...</span>
+            </form>
+
+            <div class="chat-controls">
+                <button hx-get="fragments/history.html"
+                        hx-target="#chat-messages"
+                        hx-swap="beforeend"
+                        hx-indicator="#load-indicator">
+                    Загрузить историю
+                </button>
+                <span id="load-indicator" class="indicator">Загрузка...</span>
+
+                <button hx-get="fragments/pagination.html"
+                        hx-target="#chat-messages"
+                        hx-swap="beforeend"
+                        hx-indicator="#page-indicator">
+                    Загрузить ещё сообщения
+                </button>
+                <span id="page-indicator" class="indicator">Загрузка...</span>
+            </div>
+
+            <input type="search"
+                   name="q"
+                   hx-get="fragments/search-results.html"
+                   hx-trigger="keyup changed delay:300ms"
+                   hx-target="#chat-search-results"
+                   autocomplete="off"
+                   placeholder="Поиск по чату...">
+            <div id="chat-search-results"></div>
+        </section>
     </main>
     <script src="script.js"></script>
+    <script src="https://unpkg.com/htmx.org@2.0.0"></script>
 </body>
 </html>
